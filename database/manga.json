@@ -1,51 +1,26 @@
-/* mangaJSON v1.0 Rev 0 */
-{
-  "manga_id": "a-dragonslayers-peerless-regression",
-  "title": "A Dragonslayer’s Peerless Regression",
-  "alternative_title": [
-    "Dragon-Slayer’s Martial Arts Regression",
-    "Yongsaljaui Mugongwihoe-gwi",
-    "용살자의 무공회귀"
-  ],
-  "status": "Ongoing",
-  "author": "Woo Gak",
-  "artist": "Studio Melona",
-  "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Martial Arts",
-    "Regression",
-    "Horror",
-    "Romance",
-  ],
-  "type": "Manhwa",
-  "release_year": 2023,
-  "rating": "4.8",
-  "synopsis": "Slayer naga terkuat, Ruir, gagal mencegah kehancuran dunia. Namun, saat nafas terakhirnya berembus, dia terbangun kembali di masa lalu sebagai seorang pemuda dari keluarga bangsawan rendahan yang lemah. Berbekal ingatan taktik pertempuran masa depan dan teknik bela diri tingkat tinggi, ia bertekad mengulang takdirnya untuk menjadi pembantai naga yang tak tertandingi dan menyelamatkan umat manusia.",
-  "cover_url": "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/assets/cover.jpg",
-  "chapters": [
-    {
-      "chapter_number": "01",
-      "chapter_title": "Prologue - Kehancuran dan Awal Baru",
-      "images": [
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-01/001.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-01/002.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-01/003.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-01/004.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-01/005.jpg"
-      ]
-    },
-    {
-      "chapter_number": "02",
-      "chapter_title": "Kebangkitan Tubuh yang Rapuh",
-      "images": [
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-02/001.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-02/002.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-02/003.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-02/004.jpg",
-        "https://cdn.jsdelivr.net/gh/monstacomic-storage/a-dragonslayers-peerless-regression/ch-02/005.jpg"
-      ]
-    }
-  ]
-}
+[
+  {
+    "manga_id": "Children of the Rune",
+    "title": "Children Of The Rune",
+    "status": "Ongoing",
+    "type": "Horror",
+    "cover_url": "https://via.placeholder.com/300x450/f4f7f6/ee4d2d?text=Children of the Rune",
+    "chapters": []
+  },
+  {
+    "manga_id": "Chronicles Of The Martial God_s Return",
+    "title": "Chronicles Of The Martial God_s Return",
+    "status": "Ongoing",
+    "type": "Horror",
+    "cover_url": "https://via.placeholder.com/300x450/f4f7f6/ee4d2d?text=Chronicles Of The Martial God_s Return",
+    "chapters": []
+  },
+  {
+    "manga_id": "A Cadet Becomes a Prophet",
+    "title": "A Cadet Becomes A Prophet",
+    "status": "Ongoing",
+    "type": "Romance",
+    "cover_url": "https://via.placeholder.com/300x450/f4f7f6/ee4d2d?text=A Cadet Becomes a Prophet",
+    "chapters": []
+  }
+]
